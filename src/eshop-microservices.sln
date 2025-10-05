@@ -9,6 +9,10 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Catalog", "Catalog", "{F57A
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Catalog.API", "Services\Catalog\Catalog.API\Catalog.API.csproj", "{F9302539-1679-44EE-B77C-5D91B77BC552}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "BuildingBlocks", "BuildingBlocks", "{49FA0E8E-98E6-45E5-A1BC-56A5BA45B69D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BuildingBlocks", "BuildingBlocks\BuildingBlocks\BuildingBlocks.csproj", "{0BE2BFAA-ECD0-473E-A57F-9DB370D7DFB2}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -19,6 +23,10 @@ Global
 		{F9302539-1679-44EE-B77C-5D91B77BC552}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{F9302539-1679-44EE-B77C-5D91B77BC552}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{F9302539-1679-44EE-B77C-5D91B77BC552}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0BE2BFAA-ECD0-473E-A57F-9DB370D7DFB2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0BE2BFAA-ECD0-473E-A57F-9DB370D7DFB2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0BE2BFAA-ECD0-473E-A57F-9DB370D7DFB2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0BE2BFAA-ECD0-473E-A57F-9DB370D7DFB2}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -26,5 +34,6 @@ Global
 	GlobalSection(NestedProjects) = preSolution
 		{F57A82C4-2206-42B9-88DA-D473FFA7F256} = {6966A443-F186-4329-BFF8-6CDE7C112A2D}
 		{F9302539-1679-44EE-B77C-5D91B77BC552} = {F57A82C4-2206-42B9-88DA-D473FFA7F256}
+		{0BE2BFAA-ECD0-473E-A57F-9DB370D7DFB2} = {49FA0E8E-98E6-45E5-A1BC-56A5BA45B69D}
 	EndGlobalSection
 EndGlobal
