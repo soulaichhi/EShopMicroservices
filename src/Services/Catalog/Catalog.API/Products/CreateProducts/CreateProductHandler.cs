@@ -1,4 +1,6 @@
-﻿using MediatR;
+﻿using BuildingBlocks.CQRS;
+using Catalog.API.Models;
+using MediatR;
 
 namespace Catalog.API.Products.CreateProducts
 {
@@ -7,14 +9,29 @@ namespace Catalog.API.Products.CreateProducts
       string Description,
       decimal Price,
       List<string> Category,
-      string ImageFile):IRequest<CreateProductResult>;
+      string ImageFile):ICommand<CreateProductResult>;
     public record CreateProductResult(Guid Id);
-    internal class CreateProductCommandHandler : IRequestHandler<CreateProductCommand, CreateProductResult>
+    internal class CreateProductCommandHandler : ICommandHandler<CreateProductCommand, CreateProductResult>
     {
-        public Task<CreateProductResult> Handle(CreateProductCommand request, CancellationToken cancellationToken)
+        public async Task<CreateProductResult> Handle(CreateProductCommand command, CancellationToken cancellationToken)
         {
-            //Business logic to create a product
-            throw new NotImplementedException();
+            //create product entity
+           
+          
+
+            var product = new Product
+            {
+                Id = Guid.NewGuid(),
+                Name = command.Name,
+                Description = command.Description,
+                Price = command.Price,
+                Category = command.Category,
+                ImageFile = command.ImageFile
+            };
+
+            // TODO save to db
+            //return createProductResult result
+            return new CreateProductResult(Guid.NewGuid());
         }
     }
 }
