@@ -1,8 +1,4 @@
-﻿using BuildingBlocks.CQRS;
-using Catalog.API.Models;
-using MediatR;
-
-namespace Catalog.API.Products.CreateProducts
+﻿namespace Catalog.API.Products.CreateProducts
 {
     public record CreateProductCommand(
       string Name,
@@ -11,7 +7,7 @@ namespace Catalog.API.Products.CreateProducts
       List<string> Category,
       string ImageFile):ICommand<CreateProductResult>;
     public record CreateProductResult(Guid Id);
-    internal class CreateProductCommandHandler : ICommandHandler<CreateProductCommand, CreateProductResult>
+    internal class CreateProductCommandHandler(IDocumentSession session) : ICommandHandler<CreateProductCommand, CreateProductResult>
     {
         public async Task<CreateProductResult> Handle(CreateProductCommand command, CancellationToken cancellationToken)
         {
@@ -30,8 +26,10 @@ namespace Catalog.API.Products.CreateProducts
             };
 
             // TODO save to db
+            session.Store(product);
+            await session.SaveChangesAsync(cancellationToken);
             //return createProductResult result
-            return new CreateProductResult(Guid.NewGuid());
+            return new CreateProductResult(product.Id);
         }
     }
 }

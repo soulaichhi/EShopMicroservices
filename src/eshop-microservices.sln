@@ -13,6 +13,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "BuildingBlocks", "BuildingB
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BuildingBlocks", "BuildingBlocks\BuildingBlocks\BuildingBlocks.csproj", "{0BE2BFAA-ECD0-473E-A57F-9DB370D7DFB2}"
 EndProject
+Project("{E53339B2-1760-4266-BCC7-CA923CBCF16C}") = "docker-compose", "docker-compose.dcproj", "{CFA74165-9F07-426B-85E1-2AAC68AABAFA}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,6 +29,10 @@ Global
 		{0BE2BFAA-ECD0-473E-A57F-9DB370D7DFB2}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{0BE2BFAA-ECD0-473E-A57F-9DB370D7DFB2}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{0BE2BFAA-ECD0-473E-A57F-9DB370D7DFB2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CFA74165-9F07-426B-85E1-2AAC68AABAFA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CFA74165-9F07-426B-85E1-2AAC68AABAFA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CFA74165-9F07-426B-85E1-2AAC68AABAFA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CFA74165-9F07-426B-85E1-2AAC68AABAFA}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

@@ -7,7 +7,10 @@ builder.Services.AddMediatR(config =>
 });
 var app = builder.Build();
 
-app.MapGet("/", () => "Hello World!");
+builder.Services.AddMarten(opts =>
+{
+    opts.Connection(builder.Configuration.GetConnectionString("Database")!);
+}).UseLightweightSessions();
 // COnfigure the https request pipeline
 app.MapCarter();
 app.Run();
