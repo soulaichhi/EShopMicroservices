@@ -5,12 +5,15 @@ builder.Services.AddMediatR(config =>
 {
     config.RegisterServicesFromAssembly(typeof(Program).Assembly);
 });
-var app = builder.Build();
 
 builder.Services.AddMarten(opts =>
 {
     opts.Connection(builder.Configuration.GetConnectionString("Database")!);
 }).UseLightweightSessions();
+
+var app = builder.Build();
+
+
 // COnfigure the https request pipeline
 app.MapCarter();
 app.Run();
