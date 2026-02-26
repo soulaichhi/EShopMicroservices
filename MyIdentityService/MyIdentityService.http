@@ -1,0 +1,6 @@
+@MyIdentityService_HostAddress = http://localhost:5055
+
+GET {{MyIdentityService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
