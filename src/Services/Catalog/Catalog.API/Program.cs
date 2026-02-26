@@ -16,8 +16,16 @@ builder.Services.AddMarten(opts =>
     opts.Connection(builder.Configuration.GetConnectionString("Database")!);
 }).UseLightweightSessions();
 
-var app = builder.Build();
+builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddSwaggerGen();
 
+var app = builder.Build();
+if (app.Environment.IsDevelopment())
+{
+    // These are the two lines you need for the UI:
+    app.UseSwagger();
+    app.UseSwaggerUI();
+}
 
 // COnfigure the https request pipeline
 app.MapCarter();
