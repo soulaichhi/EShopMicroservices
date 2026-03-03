@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.12.35707.178
+# Visual Studio Version 18
+VisualStudioVersion = 18.3.11505.172 d18.3
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{6966A443-F186-4329-BFF8-6CDE7C112A2D}"
 EndProject
@@ -16,6 +16,10 @@ EndProject
 Project("{E53339B2-1760-4266-BCC7-CA923CBCF16C}") = "docker-compose", "docker-compose.dcproj", "{CFA74165-9F07-426B-85E1-2AAC68AABAFA}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyIdentityService", "..\MyIdentityService\MyIdentityService.csproj", "{01172CCD-B166-4F0E-AAB5-CAAEFE97968B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Basket", "Basket", "{AD804F60-6982-46A8-A8AF-31109759F361}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Basket.API", "Services\Basket\Basket.API\Basket.API.csproj", "{68E0F733-8F13-424D-81FA-C8A0120ABAE3}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -39,6 +43,10 @@ Global
 		{01172CCD-B166-4F0E-AAB5-CAAEFE97968B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{01172CCD-B166-4F0E-AAB5-CAAEFE97968B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{01172CCD-B166-4F0E-AAB5-CAAEFE97968B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{68E0F733-8F13-424D-81FA-C8A0120ABAE3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{68E0F733-8F13-424D-81FA-C8A0120ABAE3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{68E0F733-8F13-424D-81FA-C8A0120ABAE3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{68E0F733-8F13-424D-81FA-C8A0120ABAE3}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -47,5 +55,7 @@ Global
 		{F57A82C4-2206-42B9-88DA-D473FFA7F256} = {6966A443-F186-4329-BFF8-6CDE7C112A2D}
 		{F9302539-1679-44EE-B77C-5D91B77BC552} = {F57A82C4-2206-42B9-88DA-D473FFA7F256}
 		{0BE2BFAA-ECD0-473E-A57F-9DB370D7DFB2} = {49FA0E8E-98E6-45E5-A1BC-56A5BA45B69D}
+		{AD804F60-6982-46A8-A8AF-31109759F361} = {6966A443-F186-4329-BFF8-6CDE7C112A2D}
+		{68E0F733-8F13-424D-81FA-C8A0120ABAE3} = {AD804F60-6982-46A8-A8AF-31109759F361}
 	EndGlobalSection
 EndGlobal
