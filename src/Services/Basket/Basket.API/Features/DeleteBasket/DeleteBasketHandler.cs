@@ -2,13 +2,14 @@
 {
     public record DeleteBasketCommand(string UserName) : ICommand<DeleteBasketResult>;
     public record DeleteBasketResult(string UserName);
-    public class DeleteBasketHandler : ICommandHandler<DeleteBasketCommand, DeleteBasketResult>
+    public class DeleteBasketHandler(IBasketRepository repository) : ICommandHandler<DeleteBasketCommand, DeleteBasketResult>
     {
         public async Task<DeleteBasketResult> Handle(DeleteBasketCommand command, CancellationToken cancellationToken)
         {
-            var userName = command.UserName;
+      
             // TODO: Implement the logic to delete the basket for the specified user
-            return new DeleteBasketResult(userName);
+            await repository.DeleteBasket(command.UserName, cancellationToken);
+            return new DeleteBasketResult(command.UserName);
         }
     }
 }
