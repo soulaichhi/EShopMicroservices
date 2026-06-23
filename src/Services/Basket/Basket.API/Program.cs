@@ -1,3 +1,4 @@
+using BuildingBlocks.Messaging.MassTransit;
 using Microsoft.Extensions.Caching.Distributed;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -30,6 +31,9 @@ builder.Services.AddStackExchangeRedisCache(options =>
 //    var basketRepository = provider.GetRequiredService<BasketRepository>();
 //    return new CachedBasketRepository(basketRepository, provider.GetRequiredService<IDistributedCache>());
 //});
+
+// Async communication Services
+builder.Services.AddMessageBroker(builder.Configuration);
 var app = builder.Build();
 if (app.Environment.IsDevelopment())
 {

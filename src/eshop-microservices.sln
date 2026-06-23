@@ -35,6 +35,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ordering.Application", "Ser
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ordering.Infrastructure", "Services\Ordering\Ordering.Infrastructure\Ordering.Infrastructure.csproj", "{C0BBEB55-5DAF-4EDE-A05D-CAC769A0725F}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BuildingBlocks.Messaging", "BuildingBlocks\BuildingBlocks.Messaging\BuildingBlocks.Messaging.csproj", "{FAB98A45-E024-4AEB-AF54-C73D4D047A6D}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -81,6 +83,10 @@ Global
 		{C0BBEB55-5DAF-4EDE-A05D-CAC769A0725F}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{C0BBEB55-5DAF-4EDE-A05D-CAC769A0725F}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{C0BBEB55-5DAF-4EDE-A05D-CAC769A0725F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FAB98A45-E024-4AEB-AF54-C73D4D047A6D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FAB98A45-E024-4AEB-AF54-C73D4D047A6D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FAB98A45-E024-4AEB-AF54-C73D4D047A6D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FAB98A45-E024-4AEB-AF54-C73D4D047A6D}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -98,6 +104,7 @@ Global
 		{49686D72-7C14-4E17-A7F6-D2DD7A409A14} = {0F939F66-CB17-4D79-9B08-38454D14C2C8}
 		{7ADDE498-51C4-4F60-8D61-1C5458658388} = {0F939F66-CB17-4D79-9B08-38454D14C2C8}
 		{C0BBEB55-5DAF-4EDE-A05D-CAC769A0725F} = {0F939F66-CB17-4D79-9B08-38454D14C2C8}
+		{FAB98A45-E024-4AEB-AF54-C73D4D047A6D} = {49FA0E8E-98E6-45E5-A1BC-56A5BA45B69D}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {C37E8EEB-4AD5-4535-A566-274A004EFC0A}
