@@ -13,8 +13,8 @@ using Ordering.Infrastructure.Data;
 namespace Ordering.Infrastructure.Data.Migrations
 {
     [DbContext(typeof(ApplicationDbContext))]
-    [Migration("20260618104117_InitialCreate")]
-    partial class InitialCreate
+    [Migration("20260625084954_InitialCreate_V2")]
+    partial class InitialCreate_V2
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)

@@ -1,5 +1,4 @@
-using BuildingBlocks.Messaging.MassTransit;
-using Microsoft.Extensions.Caching.Distributed;
+
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -33,7 +32,7 @@ builder.Services.AddStackExchangeRedisCache(options =>
 //});
 
 // Async communication Services
-builder.Services.AddMessageBroker(builder.Configuration);
+
 var app = builder.Build();
 if (app.Environment.IsDevelopment())
 {
