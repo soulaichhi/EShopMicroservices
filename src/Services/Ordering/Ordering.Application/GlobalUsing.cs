@@ -1,6 +1,2 @@
-﻿namespace Ordering.Application
-{
-    internal class GlobalUsing
-    {
-    }
-}
+﻿global using BuildingBlocks.CQRS;
+global using BuildingBlocks.Pagination;
